@@ -1,0 +1,10 @@
+[package]
+name = "ui-tests-test-ui-tests"
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+path = "lib.rs"
+
+[dependencies]
+ui-tests-test = { path = ".." }
